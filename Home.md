@@ -1,4 +1,4 @@
-Welcome to the Sloboda_test_task wiki by black_barkass!
+Welcome to the test task wiki by black_barkass!
 
 For beginning, you must clone this project.
 
